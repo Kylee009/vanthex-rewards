@@ -390,6 +390,45 @@ html[data-vtx-theme="dark"] .announcement-modal h2,html[data-vtx-theme="dark"] .
 @media(max-width:850px){.topbar{flex-wrap:wrap}.ticker{order:2;flex-basis:100%}.vtx-header-controls{margin-left:auto}.vtx-mode-btn{font-size:10px!important;padding:8px 9px!important}}
 @media(prefers-reduced-motion:reduce){.ticker span{animation:none!important}}
 
+
+
+/* VANTHEX accessibility pass: consistent readable text in both themes */
+.ticker span{animation-duration:90s!important}
+@keyframes marquee{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}}
+html[data-vtx-theme="dark"] body,
+html[data-vtx-theme="dark"] .main,
+html[data-vtx-theme="dark"] .main :is(h1,h2,h3,h4,h5,h6,p,span,b,strong,em,small,label,legend,li,dt,dd,td,th,caption,summary,div),
+html[data-vtx-theme="dark"] .sidebar,
+html[data-vtx-theme="dark"] .sidebar :is(b,strong,small,span,label){color:#e8edf5}
+html[data-vtx-theme="dark"] .main :is(.muted,.hint,small,.intro p,.footer,.filehint,.timeline-counts,.timeline-author small,.timeline-compose-head small,th){color:#b7c2d1!important}
+html[data-vtx-theme="dark"] .main :is(input,select,textarea){background:#101722!important;color:#f2f5f9!important;border-color:#465366!important;caret-color:#f2f5f9}
+html[data-vtx-theme="dark"] .main :is(input,textarea)::placeholder{color:#aab6c6!important;opacity:1}
+html[data-vtx-theme="dark"] .main select option{background:#101722!important;color:#f2f5f9!important}
+html[data-vtx-theme="dark"] .main a{color:#9fc8ff!important}
+html[data-vtx-theme="dark"] .main button:not(.gold):not(.danger):not(.success):not(.pill){color:#edf2f8}
+html[data-vtx-theme="dark"] .main button.ghost{background:#263241!important;color:#f1f5fa!important;border-color:#4a586b!important}
+html[data-vtx-theme="dark"] .main .nav button{color:#d6deea!important}
+html[data-vtx-theme="dark"] .main .nav button.active{color:#ffe4a8!important}
+html[data-vtx-theme="dark"] .main .pill{color:#e5edf8!important;background:#303d4d!important}
+html[data-vtx-theme="dark"] .main .pill.pending{color:#ffdf91!important;background:#51401e!important}
+html[data-vtx-theme="dark"] .main .pill.approved{color:#aaffd1!important;background:#194632!important}
+html[data-vtx-theme="dark"] .main .pill.rejected{color:#ffc0c5!important;background:#51262b!important}
+html[data-vtx-theme="dark"] .main .pill.released{color:#c5e0ff!important;background:#213d5c!important}
+html[data-vtx-theme="dark"] .main .pill.yellow{color:#ffeb9a!important;background:#65541d!important}
+html[data-vtx-theme="dark"] .main .pill.red{color:#ffc2c5!important;background:#653237!important}
+html[data-vtx-theme="dark"] .main .pill.brown{color:#f1c7a7!important;background:#513525!important}
+html[data-vtx-theme="dark"] .main .notice{color:#e9eef5!important}
+html[data-vtx-theme="dark"] .main .notice.error{color:#ffe2e4!important}
+html[data-vtx-theme="dark"] .main .ticker,html[data-vtx-theme="dark"] .main .ticker span{color:#f5e2b2!important}
+html[data-vtx-theme="dark"] .main .ticker:before{color:#e8c879!important}
+html[data-vtx-theme="dark"] .main .progress i{background:linear-gradient(90deg,#9eacc0,#f0d99c)!important}
+html[data-vtx-theme="dark"] .main .bubble p{color:#f0f4f8!important;background:#263241!important}
+html[data-vtx-theme="dark"] .main .announcement p{color:#dce4ee!important}
+html[data-vtx-theme="dark"] .main .timeline-comment{color:#e8edf5!important;background:#202b38!important}
+html[data-vtx-theme="dark"] .main .timeline-comment b{color:#fff!important}
+html[data-vtx-theme="dark"] .main .card :is(.symbol,.eyebrow,.ico){color:#e3c477!important}
+@media(prefers-reduced-motion:reduce){.ticker span{animation-duration:180s!important}}
+
 </style>
 
 <link rel="manifest" href="./manifest.webmanifest">
@@ -429,18 +468,23 @@ function toggleVtxTheme(){localStorage.setItem(VTX_THEME_KEY,vtxTheme()==='dark'
 function vtxMusicEnabled(){return localStorage.getItem(VTX_MUSIC_KEY)!=='off'}
 function ensureVtxAudio(){
  if(vtxAudio)return vtxAudio;
- vtxAudio=new Audio('assets/Victory-Circuit.mp3');vtxAudio.loop=true;vtxAudio.preload='auto';vtxAudio.volume=.38;
- vtxAudio.setAttribute('aria-hidden','true');document.body.appendChild(vtxAudio);return vtxAudio;
+ // Resolve from the deployed site root so GitHub Pages project paths work too.
+ const musicUrl=new URL('assets/Victory-Circuit.mp3',document.baseURI).href;
+ vtxAudio=new Audio();vtxAudio.src=musicUrl;vtxAudio.loop=true;vtxAudio.preload='auto';vtxAudio.volume=.42;
+ vtxAudio.setAttribute('aria-hidden','true');vtxAudio.addEventListener('error',()=>console.error('VANTHEX soundtrack could not load:',musicUrl,vtxAudio.error));
+ document.body.appendChild(vtxAudio);vtxAudio.load();return vtxAudio;
 }
 async function startVtxMusic(){
  if(!user||!profile||!vtxMusicEnabled())return;
  const audio=ensureVtxAudio();
  try{await audio.play();vtxMusicUnlockBound=false}
- catch(e){if(!vtxMusicUnlockBound){vtxMusicUnlockBound=true;
-  const unlock=()=>{vtxMusicUnlockBound=false;if(user&&profile&&vtxMusicEnabled())startVtxMusic()};
-  document.addEventListener('pointerdown',unlock,{once:true,capture:true});
-  document.addEventListener('keydown',unlock,{once:true,capture:true});
- }}
+ catch(e){
+  // Browsers block autoplay until a real user gesture. Retry on the first gesture.
+  if(!vtxMusicUnlockBound){vtxMusicUnlockBound=true;
+   const unlock=()=>{vtxMusicUnlockBound=false;if(user&&profile&&vtxMusicEnabled())startVtxMusic()};
+   ['pointerdown','touchstart','keydown'].forEach(type=>document.addEventListener(type,unlock,{once:true,capture:true}));
+  }
+ }
 }
 function syncVtxMusic(){if(!user||!profile)return;if(vtxMusicEnabled())startVtxMusic();else if(vtxAudio){vtxAudio.pause();vtxAudio.currentTime=0}}
 function toggleVtxMusic(){if(!isAdmin())return;localStorage.setItem(VTX_MUSIC_KEY,vtxMusicEnabled()?'off':'on');syncVtxMusic();render()}
