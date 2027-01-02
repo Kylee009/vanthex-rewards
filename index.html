@@ -439,111 +439,97 @@ html[data-vtx-theme="dark"] .progress{background:#303b49!important}html[data-vtx
 </style>
 
 
-<style id="vtx-final-accessible-theme-fix">
-/* Final accessibility pass: keep every theme surface and text color in sync. */
-html[data-vtx-theme="dark"]{color-scheme:dark!important;--bg:#080b10;--panel:#121923;--panel2:#1a2430;--line:#3a4655;--muted:#c0cad7;--text:#f5f7fa}
-html[data-vtx-theme="dark"] body,
-html[data-vtx-theme="dark"] .main{background:#080b10!important;color:#f5f7fa!important}
-html[data-vtx-theme="dark"] .sidebar{background:#05080d!important;color:#f5f7fa!important;border-color:#303b49!important}
-html[data-vtx-theme="dark"] .card,html[data-vtx-theme="dark"] .panel,html[data-vtx-theme="dark"] .stat,
-html[data-vtx-theme="dark"] .tier,html[data-vtx-theme="dark"] .rank-card,html[data-vtx-theme="dark"] .member,
-html[data-vtx-theme="dark"] .table-wrap,html[data-vtx-theme="dark"] .timeline-post,
-html[data-vtx-theme="dark"] .announcement-modal{background:#151d28!important;color:#f5f7fa!important;border:1px solid #354253!important;box-shadow:0 8px 24px rgba(0,0,0,.32)!important}
-html[data-vtx-theme="dark"] .card :is(h1,h2,h3,h4,p,label,th,td,strong,b,span,small,div),
-html[data-vtx-theme="dark"] .rank-card :is(h1,h2,h3,h4,p,label,strong,b,span,small,div),
-html[data-vtx-theme="dark"] .stat :is(h1,h2,h3,h4,p,strong,b,span,small,div),
-html[data-vtx-theme="dark"] .table-wrap :is(th,td),html[data-vtx-theme="dark"] .main :is(h1,h2,h3,h4,label,p){color:#f1f5f9!important;opacity:1!important;-webkit-text-fill-color:currentColor!important}
-html[data-vtx-theme="dark"] .muted,html[data-vtx-theme="dark"] .hint,html[data-vtx-theme="dark"] .intro p,
-html[data-vtx-theme="dark"] .footer,html[data-vtx-theme="dark"] .filehint,html[data-vtx-theme="dark"] small,
-html[data-vtx-theme="dark"] .rank-sub{color:#c0cad7!important;opacity:1!important;-webkit-text-fill-color:currentColor!important}
-html[data-vtx-theme="dark"] input,html[data-vtx-theme="dark"] select,html[data-vtx-theme="dark"] textarea,
-html[data-vtx-theme="dark"] input[type="file"]{background:#0b1119!important;color:#f5f7fa!important;border:1px solid #536174!important;opacity:1!important}
-html[data-vtx-theme="dark"] input::placeholder,html[data-vtx-theme="dark"] textarea::placeholder{color:#aeb9c8!important;opacity:1!important}
-html[data-vtx-theme="dark"] select option{background:#111923!important;color:#f5f7fa!important}
-html[data-vtx-theme="dark"] table{background:#121923!important;color:#f5f7fa!important}
-html[data-vtx-theme="dark"] th{background:#263241!important;color:#f5f7fa!important}
-html[data-vtx-theme="dark"] td{background:#151d28!important;color:#e8edf4!important;border-color:#354253!important}
-html[data-vtx-theme="dark"] .nav button{color:#d7dfeb!important}
-html[data-vtx-theme="dark"] .nav button.active,html[data-vtx-theme="dark"] .nav button:hover{background:#273444!important;color:#ffe5a8!important;border-color:#526276!important}
-html[data-vtx-theme="dark"] button.ghost{background:#263241!important;color:#f5f7fa!important;border:1px solid #536174!important}
-html[data-vtx-theme="dark"] button.gold{background:linear-gradient(105deg,#f0d99c,#b58a32)!important;color:#171b22!important}
-html[data-vtx-theme="dark"] button.success{background:#176344!important;color:#fff!important}
-html[data-vtx-theme="dark"] button.danger{background:#963b43!important;color:#fff!important}
-html[data-vtx-theme="dark"] .ticker{background:#171b22!important;color:#f4dfaa!important;border:1px solid #8a6d32!important}
-html[data-vtx-theme="dark"] .ticker span{color:#f4dfaa!important}
-html[data-vtx-theme="dark"] .pill{color:#fff!important}
-html[data-vtx-theme="dark"] .notice{background:#173a2c!important;color:#e4fff0!important;border-color:#367454!important}
+<style id="vtx-accessibility-contrast-final">
+/* VANTHEX final accessibility pass — scoped by the active theme */
+html[data-vtx-theme="light"] .bubble p{
+ background:#e9eef4!important;color:#17212d!important;border:1px solid #cbd5e1!important;
+ box-shadow:0 2px 8px rgba(15,23,42,.06)!important;
+}
+html[data-vtx-theme="light"] .bubble b{color:#17212d!important}
+html[data-vtx-theme="light"] .bubble small{color:#536174!important}
+html[data-vtx-theme="light"] .chatbox{background:#fff!important;border:1px solid #cbd5e1!important;border-radius:12px!important;padding:14px!important}
+html[data-vtx-theme="light"] .chatform input{background:#fff!important;color:#17212d!important;border-color:#aebdce!important}
+html[data-vtx-theme="light"] .chatform input::placeholder{color:#58677a!important;opacity:1!important}
+html[data-vtx-theme="light"] .member{background:#fff!important;color:#17212d!important;border:1px solid #cbd5e1!important;box-shadow:0 4px 14px rgba(15,23,42,.06)!important}
+html[data-vtx-theme="light"] .member h4,html[data-vtx-theme="light"] .member p{color:#17212d!important}
+html[data-vtx-theme="light"] .member p{color:#465568!important}
+html[data-vtx-theme="light"] .tier{background:#fff!important;color:#17212d!important;border-color:#cbd5e1!important}
+html[data-vtx-theme="light"] .tier b,html[data-vtx-theme="light"] .tier span{color:#17212d!important}
+html[data-vtx-theme="light"] .tier small{color:#465568!important}
+html[data-vtx-theme="light"] .pill{background:#344256!important;color:#fff!important;border:1px solid #344256!important}
+html[data-vtx-theme="light"] .pill.pending{background:#8a5a00!important;color:#fff!important}
+html[data-vtx-theme="light"] .pill.approved{background:#14623e!important;color:#fff!important}
+html[data-vtx-theme="light"] .pill.rejected{background:#a12632!important;color:#fff!important}
+html[data-vtx-theme="light"] .pill.released{background:#174f82!important;color:#fff!important}
+html[data-vtx-theme="light"] .ticker{background:linear-gradient(105deg,#fffdf7,#f4eedf 48%,#fff)!important;color:#202833!important;border:1px solid #bfa45f!important}
+html[data-vtx-theme="light"] .ticker span{color:#202833!important;text-shadow:none!important}
+html[data-vtx-theme="light"] .ticker:before{color:#795817!important;background:linear-gradient(90deg,#fffdf7 82%,rgba(255,253,247,0))!important}
+html[data-vtx-theme="light"] .tablewrap,html[data-vtx-theme="light"] .table-wrap{background:#fff!important}
+html[data-vtx-theme="light"] table tbody tr:hover{background:#eef3f8!important}
+html[data-vtx-theme="light"] .card a,html[data-vtx-theme="light"] .member a{color:#174f91!important}
+html[data-vtx-theme="light"] .notice{background:#e8f5ee!important;color:#145c3a!important;border-color:#9ac9ae!important}
+html[data-vtx-theme="light"] .notice.error{background:#fff0f0!important;color:#922b35!important;border-color:#e3a4aa!important}
+
+html[data-vtx-theme="dark"] .bubble p{
+ background:#263241!important;color:#f4f7fb!important;border:1px solid #465568!important;
+ box-shadow:0 2px 8px rgba(0,0,0,.2)!important;
+}
+html[data-vtx-theme="dark"] .bubble b{color:#f4f7fb!important}
+html[data-vtx-theme="dark"] .bubble small{color:#c0cad7!important}
+html[data-vtx-theme="dark"] .chatbox{background:#0e141d!important;border:1px solid #354253!important;border-radius:12px!important;padding:14px!important}
+html[data-vtx-theme="dark"] .chatform input{background:#090e15!important;color:#f4f7fb!important;border-color:#465467!important}
+html[data-vtx-theme="dark"] .chatform input::placeholder{color:#aeb9c8!important;opacity:1!important}
+html[data-vtx-theme="dark"] .member{background:#151c26!important;color:#f4f7fb!important;border:1px solid #344152!important;box-shadow:0 6px 18px rgba(0,0,0,.24)!important}
+html[data-vtx-theme="dark"] .member h4,html[data-vtx-theme="dark"] .member p{color:#f4f7fb!important}
+html[data-vtx-theme="dark"] .member p{color:#c3ccd8!important}
+html[data-vtx-theme="dark"] .tier{background:#151c26!important;color:#f4f7fb!important;border-color:#3a4656!important}
+html[data-vtx-theme="dark"] .tier b,html[data-vtx-theme="dark"] .tier span{color:#f4f7fb!important}
+html[data-vtx-theme="dark"] .tier small{color:#c3ccd8!important}
+html[data-vtx-theme="dark"] .pill{background:#344256!important;color:#f4f7fb!important;border:1px solid #526174!important}
+html[data-vtx-theme="dark"] .pill.pending{background:#75500c!important;color:#fff0c8!important}
+html[data-vtx-theme="dark"] .pill.approved{background:#155b3b!important;color:#d5ffe8!important}
+html[data-vtx-theme="dark"] .pill.rejected{background:#7b2933!important;color:#ffe0e3!important}
+html[data-vtx-theme="dark"] .pill.released{background:#194b7a!important;color:#d9edff!important}
+html[data-vtx-theme="dark"] .ticker{background:linear-gradient(105deg,#171b22,#242015 48%,#171b22)!important;color:#f2dfae!important;border:1px solid #92763d!important}
+html[data-vtx-theme="dark"] .ticker span{color:#f2dfae!important;text-shadow:none!important}
+html[data-vtx-theme="dark"] .ticker:before{color:#e0bf72!important;background:linear-gradient(90deg,#171b22 82%,transparent)!important}
+html[data-vtx-theme="dark"] table tbody tr:hover{background:#202a37!important}
+html[data-vtx-theme="dark"] .notice{background:#173a2c!important;color:#d8ffeb!important;border-color:#367454!important}
 html[data-vtx-theme="dark"] .notice.error{background:#48262c!important;color:#ffe1e4!important;border-color:#87434d!important}
-html[data-vtx-theme="dark"] .progress{background:#303b49!important}
-html[data-vtx-theme="light"]{color-scheme:light!important;--bg:#f3f5f8;--panel:#fff;--panel2:#f8fafc;--line:#cbd5e1;--muted:#475569;--text:#111827}
-html[data-vtx-theme="light"] body,html[data-vtx-theme="light"] .main{background:#f3f5f8!important;color:#111827!important}
-html[data-vtx-theme="light"] .card,html[data-vtx-theme="light"] .panel,html[data-vtx-theme="light"] .stat,
-html[data-vtx-theme="light"] .tier,html[data-vtx-theme="light"] .rank-card,html[data-vtx-theme="light"] .member,
-html[data-vtx-theme="light"] .table-wrap,html[data-vtx-theme="light"] .timeline-post,
-html[data-vtx-theme="light"] .announcement-modal{background:#fff!important;color:#111827!important;border:1px solid #cbd5e1!important}
-html[data-vtx-theme="light"] .card :is(h1,h2,h3,h4,p,label,th,td,strong,b,span,small,div),
-html[data-vtx-theme="light"] .rank-card :is(h1,h2,h3,h4,p,strong,b,span,small,div),
-html[data-vtx-theme="light"] .stat :is(h1,h2,h3,h4,p,strong,b,span,small,div),
-html[data-vtx-theme="light"] .table-wrap :is(th,td),html[data-vtx-theme="light"] .main :is(h1,h2,h3,h4,label,p){color:#17202b!important;opacity:1!important;-webkit-text-fill-color:currentColor!important}
-html[data-vtx-theme="light"] .muted,html[data-vtx-theme="light"] .hint,html[data-vtx-theme="light"] .intro p,
-html[data-vtx-theme="light"] .footer,html[data-vtx-theme="light"] .filehint,html[data-vtx-theme="light"] small,
-html[data-vtx-theme="light"] .rank-sub{color:#475569!important;opacity:1!important;-webkit-text-fill-color:currentColor!important}
-html[data-vtx-theme="light"] input,html[data-vtx-theme="light"] select,html[data-vtx-theme="light"] textarea{background:#fff!important;color:#17202b!important;border:1px solid #aab7c6!important}
-html[data-vtx-theme="light"] input::placeholder,html[data-vtx-theme="light"] textarea::placeholder{color:#64748b!important;opacity:1!important}
-html[data-vtx-theme="light"] th{background:#eef2f6!important;color:#263445!important}
-html[data-vtx-theme="light"] td{background:#fff!important;color:#17202b!important}
+
+/* Sidebar identity, larger logo and consistent navigation */
+.sidebrand{min-height:94px!important;gap:13px!important;padding:8px 8px 20px!important}
+.sidebrand img{width:76px!important;height:76px!important;min-width:76px!important;object-fit:contain!important}
+.sidebrand b{font-size:16px!important;letter-spacing:.13em!important;line-height:1.25!important}
+.sidebrand small{font-size:10px!important;letter-spacing:.12em!important;line-height:1.4!important}
+.nav{margin-top:20px!important;gap:6px!important}
+.nav button{min-height:42px!important;font-size:13px!important;font-weight:650!important}
+.nav button .ico{font-size:15px!important}
+html[data-vtx-theme="light"] .sidebar{background:#17212d!important;color:#f8fafc!important;border-right:1px solid #344253!important}
+html[data-vtx-theme="light"] .sidebrand b,html[data-vtx-theme="light"] .sidebrand small,html[data-vtx-theme="light"] .sideuser b,html[data-vtx-theme="light"] .sideuser small{color:#f8fafc!important}
 html[data-vtx-theme="light"] .nav button{color:#e2e8f0!important}
-html[data-vtx-theme="light"] .nav button.active,html[data-vtx-theme="light"] .nav button:hover{background:#293748!important;color:#fff!important}
-html[data-vtx-theme="light"] button.ghost{background:#e9eef4!important;color:#1e293b!important;border-color:#b8c4d2!important}
-html[data-vtx-theme="light"] button.gold{background:linear-gradient(105deg,#f2dfaa,#c9a34e)!important;color:#171b22!important}
-html[data-vtx-theme="light"] button.success{background:#176344!important;color:#fff!important}
-html[data-vtx-theme="light"] button.danger{background:#9f3038!important;color:#fff!important}
-html[data-vtx-theme="light"] .ticker{background:#171b22!important;color:#f4dfaa!important;border-color:#92763d!important}
-html[data-vtx-theme="light"] .ticker span{color:#f4dfaa!important}
-</style>
+html[data-vtx-theme="light"] .nav button.active,html[data-vtx-theme="light"] .nav button:hover{background:#293748!important;color:#fff!important;border-color:#c29b49!important}
+html[data-vtx-theme="dark"] .sidebar{background:#080d14!important;color:#f4f7fb!important;border-right:1px solid #344152!important}
+html[data-vtx-theme="dark"] .nav button{color:#d5deea!important}
+html[data-vtx-theme="dark"] .nav button.active,html[data-vtx-theme="dark"] .nav button:hover{background:#273444!important;color:#ffe5a8!important;border-color:#92763d!important}
 
-
-<style id="vtx-facebook-inspired-light-only">
-/* VANTHEX light-only social layout: inspired by Facebook's clean light interface. */
-:root{color-scheme:light!important;--bg:#f0f2f5;--panel:#fff;--panel2:#f7f8fa;--line:#d8dde5;--muted:#656f7d;--text:#1c1e21}
-html,body{background:#f0f2f5!important;color:#1c1e21!important}
-body{font-family:Arial,Helvetica,sans-serif!important}
-.main{background:#f0f2f5!important;color:#1c1e21!important}
-.sidebar{background:#fff!important;color:#1c1e21!important;border-right:1px solid #dfe3e8!important;box-shadow:1px 0 4px rgba(0,0,0,.035)!important}
-.sidebrand{border-bottom:1px solid #e4e6eb!important}
-.sidebrand b,.sidebrand small,.sideuser b,.sideuser small{color:#1c1e21!important}
-.nav button{color:#343a40!important;border-radius:9px!important}
-.nav button:hover,.nav button.active{background:#e7f3ff!important;color:#0866ff!important;border-color:transparent!important}
-.topbar{background:#fff!important;border:1px solid #e4e6eb!important;border-radius:12px!important;box-shadow:0 1px 3px rgba(0,0,0,.06)!important}
-.ticker{background:#fff!important;border:1px solid #e4e6eb!important;color:#1c1e21!important;box-shadow:none!important;border-radius:10px!important}
-.ticker span{color:#344054!important;text-shadow:none!important}
-.ticker:before{background:linear-gradient(90deg,#fff 82%,transparent)!important;color:#0866ff!important}
-.card,.panel,.stat,.tier,.rank-card,.member,.table-wrap,.timeline-post,.announcement-modal,.dashboard-member-card{background:#fff!important;color:#1c1e21!important;border:1px solid #e4e6eb!important;border-radius:12px!important;box-shadow:0 1px 2px rgba(0,0,0,.055)!important}
-h1,h2,h3,h4,strong,b,label,th,td,p,.card span,.rank-card span{color:#1c1e21!important;opacity:1!important;-webkit-text-fill-color:currentColor!important}
-small,.muted,.hint,.intro p,.footer,.filehint,.rank-sub,.timeline-counts{color:#656f7d!important;opacity:1!important}
-input,select,textarea,input[type=file]{background:#fff!important;color:#1c1e21!important;border:1px solid #ccd0d5!important;border-radius:8px!important;box-shadow:none!important}
-input:focus,select:focus,textarea:focus{border-color:#0866ff!important;outline:2px solid rgba(8,102,255,.13)!important}
-input::placeholder,textarea::placeholder{color:#737b87!important;opacity:1!important}
-select option{background:#fff!important;color:#1c1e21!important}
-table{background:#fff!important;color:#1c1e21!important;border-color:#e4e6eb!important}
-th{background:#f7f8fa!important;color:#4b5563!important}
-td{background:#fff!important;color:#1c1e21!important;border-color:#e4e6eb!important}
-button{border-radius:8px!important}
-button.ghost{background:#e4e6eb!important;color:#1c1e21!important;border:1px solid #e4e6eb!important}
-button.ghost:hover{background:#d8dadf!important}
-button.gold{background:#e7b84b!important;color:#1c1e21!important;border:1px solid #d4a536!important}
-button.success{background:#18794e!important;color:#fff!important}
-button.danger{background:#d93036!important;color:#fff!important}
-.nav button.active{font-weight:700!important}
-.pill{color:#fff!important}
-.notice{background:#e7f3ff!important;color:#084298!important;border:1px solid #b6d4fe!important}
-.notice.error{background:#fce8e6!important;color:#b3261e!important;border:1px solid #f3b8b4!important}
-.progress{background:#e4e6eb!important}
-.timeline-comment{background:#f0f2f5!important}
-.timeline-comment b,.timeline-comment span{color:#1c1e21!important}
-.vtx-mode-btn,#vtx-theme-toggle{display:none!important}
-.footer{padding:18px 8px!important}
-@media(max-width:850px){.sidebar{background:#fff!important}.topbar{background:#fff!important}}
+/* General text, controls, tables and responsive behaviour */
+html[data-vtx-theme="light"] .card,html[data-vtx-theme="light"] .panel,html[data-vtx-theme="light"] .stat,html[data-vtx-theme="light"] .rank-card,html[data-vtx-theme="light"] .announcement,html[data-vtx-theme="light"] .tablewrap{color:#17212d!important}
+html[data-vtx-theme="light"] .card :is(div,span,strong,b,em){opacity:1}
+html[data-vtx-theme="dark"] .card,html[data-vtx-theme="dark"] .panel,html[data-vtx-theme="dark"] .stat,html[data-vtx-theme="dark"] .rank-card,html[data-vtx-theme="dark"] .announcement,html[data-vtx-theme="dark"] .tablewrap{color:#f4f7fb!important}
+html[data-vtx-theme="dark"] .card :is(div,span,strong,b,em){opacity:1}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #c49b43!important;outline-offset:2px!important}
+.chatbox{scrollbar-color:#8b96a5 transparent;scrollbar-width:thin}
+@media(max-width:720px){
+ .sidebrand img{width:66px!important;height:66px!important;min-width:66px!important}
+ .sidebrand{min-height:82px!important}
+ .chatbox{height:55vh!important;min-height:260px!important}
+ .chatform{align-items:stretch!important}
+ .chatform input{min-width:0!important}
+ .membergrid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr))!important}
+ .ticker span{font-size:11px!important;letter-spacing:.04em!important}
+}
+@media(prefers-reduced-motion:reduce){.ticker span{animation:none!important}}
 </style>
 
 </head>
@@ -562,11 +548,16 @@ const TAGS=['Competitive Player','Clan Officer','Recruitment Head','Content Crea
 const VIOLS=[['None',0,''],['Sexual Behaviour',3,'yellow'],['Attitude Behaviour',1,'red'],['Cheating Behaviour',6,'brown']];
 const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let sb=null,user=null,profile=null,loadError='',loadWarning='',tab='overview',data={members:[],claims:[],logs:[],announcements:[],announcementReads:[],messages:[],referrals:[],teams:[],merchClaims:[]},notice='',error='',proofFile=null,avatarFile=null,announceFile=null,channel=null;
+const VTX_THEME_KEY='vanthex_display_theme_v1';
 const VTX_MUSIC_KEY='vanthex_admin_music_enabled_v1';
 let vtxAudio=null,vtxMusicUnlockBound=false;
-function vtxTheme(){return 'light'}
-function applyVtxTheme(){document.documentElement.dataset.vtxTheme='light';document.documentElement.style.colorScheme='light'}
-function toggleVtxTheme(){applyVtxTheme()}
+function vtxTheme(){return localStorage.getItem(VTX_THEME_KEY)==='dark'?'dark':'light'}
+function applyVtxTheme(){
+ const mode=vtxTheme();document.documentElement.dataset.vtxTheme=mode;document.documentElement.style.colorScheme=mode;
+ const button=document.getElementById('vtx-theme-toggle');
+ if(button){button.textContent=mode==='dark'?'☀ LIGHT MODE':'☾ DARK MODE';button.setAttribute('aria-label',mode==='dark'?'Switch to light mode':'Switch to dark mode')}
+}
+function toggleVtxTheme(){localStorage.setItem(VTX_THEME_KEY,vtxTheme()==='dark'?'light':'dark');applyVtxTheme()}
 function vtxMusicEnabled(){return localStorage.getItem(VTX_MUSIC_KEY)!=='off'}
 function ensureVtxAudio(){
  if(vtxAudio)return vtxAudio;
@@ -722,7 +713,7 @@ function timelinePage(){
 }
 
 function navItems(){return [['overview','⌂','Dashboard'],['timeline','▤','Timeline'],['rewards','◇','Diamond Rewards'],['claims','◈','My Claims'],['teamregister','⚔','Team Registration'],['teams','♜','Registered Teams'],['teamrewards','◆','Team Rewards'],['merch','▣','Merch & Vouchers'],['leaderboard','♛','Leaderboard'],['members','♙','Members'],['profile','◎','My Profile'],['announcements','▤','Announcements'],['referrals','♧','Referrals'],['chat','☏','Clan Chat'],...(isAdmin()?[['admin','⚙','Admin Control']]:[]) ]}
-function render(){if(!user){authView('login');return}if(!profile){$('#app').innerHTML=`<div class="auth-wrap"><div class="auth-card"><div class="brand">${logo()}<h1>VANTHEX ESPORTS</h1><p>PLAYER PROFILE COULD NOT LOAD</p></div><div class="notice error">${esc(loadError||'The player profile is unavailable.')}</div><p class="hint">First identify whether this is a connection failure or a database permission/schema error. For “Failed to fetch”, verify the Supabase Project URL, active project status, browser/network access and Supabase API availability. For a returned SQL error, check the profiles table, its SELECT policy and SQL migrations in Supabase → Logs → API.</p><div class="row"><button class="gold" onclick="loadAll()">RETRY PROFILE</button><button class="ghost" onclick="signout()">SIGN OUT</button></div></div></div>`;return}const item=navItems().find(x=>x[0]===tab);$('#app').innerHTML=`<div class="app"><aside class="sidebar" id="sidebar"><div class="sidebrand">${logo()}<div><b>VANTHEX</b><small>ESPORTS • VTX</small></div></div><nav class="nav">${navItems().map(([id,ic,name])=>`<button class="${tab===id?'active':''}" onclick="go('${id}')"><span class="ico">${ic}</span>${name}</button>`).join('')}</nav><div class="sideuser"><img class="avatar" src="${esc(profile.avatar_url||'')}" onerror="this.outerHTML='<div class=\'avatar\'>${esc((profile.username||'V')[0].toUpperCase())}</div>'"><div class="who"><b>${esc(profile.username)}</b><small>${esc(profile.vip_level||'Recruit')} • ${esc(profile.player_tag||'Casual Player')}</small></div><button class="ghost" title="Sign out" onclick="signout()">↪</button></div></aside><main class="main"><div class="topbar"><button class="ghost mobilemenu" onclick="$('#sidebar').classList.toggle('open')">☰</button><div class="ticker"><span>${(()=>{const message=data.announcements.length?data.announcements.map(a=>esc(a.title)).join('　 ✦　 '):'VANTHEX ESPORTS • RISE ABOVE. STRIKE WITH PRECISION.';const line=`✦　VANTHEX ESPORTS [VTX]　✦　${message}　✦　ROS ORIGIN　✦　LOYALTY • TEAMWORK • DISCIPLINE • VICTORY　✦　RISE ABOVE. STRIKE WITH PRECISION.　✦　`;return line+line+line+line})()}</span></div><div class="vtx-header-controls">${isAdmin()?`<button class="ghost vtx-mode-btn vtx-music-admin" onclick="toggleVtxMusic()" type="button">${vtxMusicEnabled()?'♫ MUSIC ON':'♫ MUSIC OFF'}</button>`:''}<span class="pill">${isAdmin()?'ADMIN':'PLAYER'}</span></div></div>${shellMsg()}${loadWarning?`<div class="notice error">${esc(loadWarning)}</div>`:''}<div id="page">${pageContent()}</div><div class="footer">© ${new Date().getFullYear()} VANTHEX ESPORTS [VTX] • ROS ORIGIN • RISE ABOVE. STRIKE WITH PRECISION.</div></main></div>${announcementPopupHtml()}`;applyVtxTheme();syncVtxMusic()}
+function render(){if(!user){authView('login');return}if(!profile){$('#app').innerHTML=`<div class="auth-wrap"><div class="auth-card"><div class="brand">${logo()}<h1>VANTHEX ESPORTS</h1><p>PLAYER PROFILE COULD NOT LOAD</p></div><div class="notice error">${esc(loadError||'The player profile is unavailable.')}</div><p class="hint">First identify whether this is a connection failure or a database permission/schema error. For “Failed to fetch”, verify the Supabase Project URL, active project status, browser/network access and Supabase API availability. For a returned SQL error, check the profiles table, its SELECT policy and SQL migrations in Supabase → Logs → API.</p><div class="row"><button class="gold" onclick="loadAll()">RETRY PROFILE</button><button class="ghost" onclick="signout()">SIGN OUT</button></div></div></div>`;return}const item=navItems().find(x=>x[0]===tab);$('#app').innerHTML=`<div class="app"><aside class="sidebar" id="sidebar"><div class="sidebrand">${logo()}<div><b>VANTHEX</b><small>ESPORTS • VTX</small></div></div><nav class="nav">${navItems().map(([id,ic,name])=>`<button class="${tab===id?'active':''}" onclick="go('${id}')"><span class="ico">${ic}</span>${name}</button>`).join('')}</nav><div class="sideuser"><img class="avatar" src="${esc(profile.avatar_url||'')}" onerror="this.outerHTML='<div class=\'avatar\'>${esc((profile.username||'V')[0].toUpperCase())}</div>'"><div class="who"><b>${esc(profile.username)}</b><small>${esc(profile.vip_level||'Recruit')} • ${esc(profile.player_tag||'Casual Player')}</small></div><button class="ghost" title="Sign out" onclick="signout()">↪</button></div></aside><main class="main"><div class="topbar"><button class="ghost mobilemenu" onclick="$('#sidebar').classList.toggle('open')">☰</button><div class="ticker"><span>${(()=>{const message=data.announcements.length?data.announcements.map(a=>esc(a.title)).join('　 ✦　 '):'VANTHEX ESPORTS • RISE ABOVE. STRIKE WITH PRECISION.';const line=`✦　VANTHEX ESPORTS [VTX]　✦　${message}　✦　ROS ORIGIN　✦　LOYALTY • TEAMWORK • DISCIPLINE • VICTORY　✦　RISE ABOVE. STRIKE WITH PRECISION.　✦　`;return line+line+line+line})()}</span></div><div class="vtx-header-controls"><button class="ghost vtx-mode-btn" id="vtx-theme-toggle" onclick="toggleVtxTheme()" type="button">☾ DARK MODE</button>${isAdmin()?`<button class="ghost vtx-mode-btn vtx-music-admin" onclick="toggleVtxMusic()" type="button">${vtxMusicEnabled()?'♫ MUSIC ON':'♫ MUSIC OFF'}</button>`:''}<span class="pill">${isAdmin()?'ADMIN':'PLAYER'}</span></div></div>${shellMsg()}${loadWarning?`<div class="notice error">${esc(loadWarning)}</div>`:''}<div id="page">${pageContent()}</div><div class="footer">© ${new Date().getFullYear()} VANTHEX ESPORTS [VTX] • ROS ORIGIN • RISE ABOVE. STRIKE WITH PRECISION.</div></main></div>${announcementPopupHtml()}`;applyVtxTheme();syncVtxMusic()}
 
 function announcementPopupHtml(){
  if(!user||!profile)return '';
@@ -787,7 +778,7 @@ function pageContent(){const bal=Number(profile.points_balance||0),next=TIERS.fi
  const nextTier=memberTiers.find(x=>x[1]>lifetimeVictoryPoints);
  const tierPct=nextTier?Math.min(100,Math.max(0,(lifetimeVictoryPoints-currentTier[1])/(nextTier[1]-currentTier[1])*100)):100;
  const recentClaims=memberClaims.slice(0,5);
- return `${intro('VANTHEX COMMAND CENTER','Your ROS Origin rewards, three member progression categories and clan activity at a glance.')}<section class="card dashboard-member-card"><img class="dashboard-member-avatar" src="${esc(profile.avatar_url||'')}" onerror="this.outerHTML='<div class=\\'dashboard-member-avatar dashboard-member-fallback\\'>${esc((profile.username||'V').slice(0,1).toUpperCase())}</div>'" alt="Member profile picture"><div><div class="dashboard-member-kicker">WELCOME TO VANTHEX</div><h2>${esc(profile.username||'VANTHEX Member')}</h2><p>${esc(profile.ign||'IGN not set')} · UID ${esc(profile.uid||'Not set')}</p><small>${esc(profile.player_tag||'VANTHEX Member')} · ${esc(profile.vip_level||'Recruit')}</small></div><button class="ghost" onclick="go('profile')">EDIT PROFILE</button></section><div class="grid">${stat('VERIFIED VICTORY POINTS',fmt(bal),'◇')}${stat('TOTAL DIAS CLAIMED',fmt(totalDias),'💎')}${stat('DIAS RELEASED',fmt(releasedDias),'✓')}${stat('LIFETIME VICTORY POINTS',fmt(lifetimeVictoryPoints),'🏆')}${stat('ACTIVE CLAN MEMBERS',fmt(data.members.filter(m=>!m.kicked).length),'♙')}</div><div class="rank-grid"><section class="rank-card"><div class="rank-icon">♛</div><h3>VIP LOYALTY RANK</h3><div class="rank-value">${esc(currentVip)}</div><div class="rank-sub">${fmt(vipPoints)} VIP points</div><div class="progress"><i style="width:${vipPct}%"></i></div><div class="rank-sub">${nextVip[1]>vipPoints?`Next: ${esc(nextVip[0])} at ${fmt(nextVip[1])} VIP points`:'Top configured VIP milestone reached'}</div><div class="rank-sub">Assigned and managed by VANTHEX administration.</div></section><section class="rank-card"><div class="rank-icon">◷</div><h3>CLAN MEMBERSHIP TENURE</h3><div class="rank-value">${esc(tenure)}</div><div class="rank-sub">Official join date: ${date(clanStart)}</div><div class="rank-sub">${Number.isNaN(new Date(clanStart).getTime())?'Ask an administrator to confirm your joining date.':'Duration is calculated automatically from your clan joining date.'}</div><div class="rank-sub">System-generated membership record.</div></section><section class="rank-card"><div class="rank-icon">✦</div><h3>MEMBER TIER RANK</h3><div class="rank-value">${esc(currentTier[0])}</div><div class="rank-sub">${fmt(lifetimeVictoryPoints)} lifetime verified Victory Points</div><div class="progress"><i style="width:${tierPct}%"></i></div><div class="rank-sub">${nextTier?`Next: ${esc(nextTier[0])} at ${fmt(nextTier[1])} points`:'Highest configured member tier reached'}</div><div class="rank-sub">Calculated automatically from approved victory-point submissions; claims do not lower this lifetime total.</div></section></div><div class="two"><section class="card"><h3>ACCOUNT STATUS</h3><p>${eligible()?'<span class="pill approved">ELIGIBLE FOR REWARDS</span>':'<span class="pill rejected">REWARD RESTRICTED</span>'}</p>${profile.violation_type?`<p>${esc(profile.violation_type)} • until ${date(profile.suspended_until)}</p>`:'<p class="muted">No active violation restriction.</p>'}<p class="hint">IGN: ${esc(profile.ign)}<br>UID: ${esc(profile.uid)}</p></section><section class="card"><h3>RECENT DIAMOND CLAIMS</h3>${table(['DATE','DIAS','STATUS'],recentClaims.map(c=>[date(c.created_at),fmt(c.dias),`<span class="pill ${c.status}">${esc(c.status.toUpperCase())}</span>`]))}<button class="ghost" onclick="go('claims')">VIEW ALL CLAIMS →</button></section></div><section class="card"><div class="sectionhead"><h3>LATEST ANNOUNCEMENTS</h3><button class="ghost" onclick="go('announcements')">VIEW ALL</button></div>${announcementList(data.announcements.slice(0,3))}</section><section class="card"><h3>SUPPORTED GAMES</h3><p class="muted">VANTHEX competitive community • ROS Origin</p><div class="configwarn">Only verified ROS Origin victory-game points are accepted. Upload a clear screenshot for every submission.</div></section>`;
+ return `${intro('VANTHEX COMMAND CENTER','Your ROS Origin rewards, three member progression categories and clan activity at a glance.')}<section class="card dashboard-member-card"><img class="dashboard-member-avatar" src="${esc(profile.avatar_url||'')}" onerror="this.outerHTML='<div class=\\'dashboard-member-avatar dashboard-member-fallback\\'>${esc((profile.username||'V').slice(0,1).toUpperCase())}</div>'" alt="Member profile picture"><div><div class="dashboard-member-kicker">WELCOME TO VANTHEX</div><h2>${esc(profile.username||'VANTHEX Member')}</h2><p>${esc(profile.ign||'IGN not set')} · UID ${esc(profile.uid||'Not set')}</p><small>${esc(profile.player_tag||'VANTHEX Member')} · ${esc(profile.vip_level||'Recruit')}</small></div><button class="ghost" onclick="go('profile')">EDIT PROFILE</button></section><div class="grid">${stat('VERIFIED VICTORY POINTS',fmt(bal),'◇')}${stat('TOTAL DIAS CLAIMED',fmt(totalDias),'💎')}${stat('DIAS RELEASED',fmt(releasedDias),'✓')}${stat('LIFETIME VICTORY POINTS',fmt(lifetimeVictoryPoints),'🏆')}</div><div class="rank-grid"><section class="rank-card"><div class="rank-icon">♛</div><h3>VIP LOYALTY RANK</h3><div class="rank-value">${esc(currentVip)}</div><div class="rank-sub">${fmt(vipPoints)} VIP points</div><div class="progress"><i style="width:${vipPct}%"></i></div><div class="rank-sub">${nextVip[1]>vipPoints?`Next: ${esc(nextVip[0])} at ${fmt(nextVip[1])} VIP points`:'Top configured VIP milestone reached'}</div><div class="rank-sub">Assigned and managed by VANTHEX administration.</div></section><section class="rank-card"><div class="rank-icon">◷</div><h3>CLAN MEMBERSHIP TENURE</h3><div class="rank-value">${esc(tenure)}</div><div class="rank-sub">Official join date: ${date(clanStart)}</div><div class="rank-sub">${Number.isNaN(new Date(clanStart).getTime())?'Ask an administrator to confirm your joining date.':'Duration is calculated automatically from your clan joining date.'}</div><div class="rank-sub">System-generated membership record.</div></section><section class="rank-card"><div class="rank-icon">✦</div><h3>MEMBER TIER RANK</h3><div class="rank-value">${esc(currentTier[0])}</div><div class="rank-sub">${fmt(lifetimeVictoryPoints)} lifetime verified Victory Points</div><div class="progress"><i style="width:${tierPct}%"></i></div><div class="rank-sub">${nextTier?`Next: ${esc(nextTier[0])} at ${fmt(nextTier[1])} points`:'Highest configured member tier reached'}</div><div class="rank-sub">Calculated automatically from approved victory-point submissions; claims do not lower this lifetime total.</div></section></div><div class="two"><section class="card"><h3>ACCOUNT STATUS</h3><p>${eligible()?'<span class="pill approved">ELIGIBLE FOR REWARDS</span>':'<span class="pill rejected">REWARD RESTRICTED</span>'}</p>${profile.violation_type?`<p>${esc(profile.violation_type)} • until ${date(profile.suspended_until)}</p>`:'<p class="muted">No active violation restriction.</p>'}<p class="hint">IGN: ${esc(profile.ign)}<br>UID: ${esc(profile.uid)}</p></section><section class="card"><h3>RECENT DIAMOND CLAIMS</h3>${table(['DATE','DIAS','STATUS'],recentClaims.map(c=>[date(c.created_at),fmt(c.dias),`<span class="pill ${c.status}">${esc(c.status.toUpperCase())}</span>`]))}<button class="ghost" onclick="go('claims')">VIEW ALL CLAIMS →</button></section></div><section class="card"><div class="sectionhead"><h3>LATEST ANNOUNCEMENTS</h3><button class="ghost" onclick="go('announcements')">VIEW ALL</button></div>${announcementList(data.announcements.slice(0,3))}</section><section class="card"><h3>SUPPORTED GAMES</h3><p class="muted">VANTHEX competitive community • ROS Origin</p><div class="configwarn">Only verified ROS Origin victory-game points are accepted. Upload a clear screenshot for every submission.</div></section>`;
 }case'rewards':return `${intro('DIAMOND REWARDS','25 diamond reward milestones. Starting at 3,000 points, each regular level adds 2,000 points and 300 DIAS. The final 50,000-point milestone is the capped final tier. A successful claim deducts only the selected milestone cost; unused verified points remain in your balance.')}<div class="configwarn">Only ROS Origin victory games count. Screenshots are reviewed by an administrator. Points are credited only after approval.</div><section class="card"><h3>SUBMIT VICTORY POINTS</h3><form id="pointform" class="stack"><div class="cols"><label>Accumulated victory points<input name="points" type="number" min="1" max="1000000" step="1" required placeholder="Enter points shown in screenshot"></label><label>Screenshot proof<input name="proof" type="file" accept="image/png,image/jpeg,image/webp" required></label></div><span class="filehint" id="proofname">Choose a screenshot showing your ROS Origin victory points.</span><button class="gold" ${eligible()?'':'disabled'}>SUBMIT FOR ADMIN VERIFICATION</button></form></section><section class="card"><div class="sectionhead"><h3>AVAILABLE REWARD MILESTONES</h3><span class="pill">BALANCE ${fmt(bal)} PTS</span></div>${tierCards()}</section>`;
 case'teamregister':return `${intro('TEAM REGISTRATION','Choose Duo, Squad or Fireteam. The Team Leader dropdown, automatic team name preview and the correct number of member dropdowns will appear only after you select a format.')}<section class="card"><h3>REGISTER A TEAM</h3><form id="teamform" class="stack"><label>Team format<select name="team_type" required onchange="renderTeamMemberFields(this.value)"><option value="">Select team format</option>${TEAM_TYPES.map(x=>`<option value="${x}">${x}</option>`).join('')}</select></label><div id="team-details-fields"><p class="hint">Select a team format to display the team leader, generated team name and required member dropdowns.</p></div></form></section><section class="card"><h3>MY TEAM APPLICATIONS</h3>${table(['DATE','TEAM NAME','FORMAT','LEADER','TEAM MEMBERS','STATUS'],data.teams.filter(t=>t.leader_id===user.id).map(t=>[date(t.created_at),esc(t.team_name),esc(t.team_type),esc(profile.username),teamRosterHtml(t),`<span class="pill ${t.status}">${esc(t.status.toUpperCase())}</span>`]))}</section>`;
 case'teams':return `${intro('REGISTERED VANTHEX TEAMS','Official approved team registrations, including their complete player rosters.')}<section class="card">${table(['TEAM','FORMAT','TEAM LEADER','REGISTERED MEMBERS','APPROVED','STATUS'],data.teams.filter(t=>t.status==='approved').map(t=>[esc(t.team_name),esc(t.team_type),esc(data.members.find(m=>m.id===t.leader_id)?.username||'VTX Member'),teamRosterHtml(t),date(t.reviewed_at),'<span class="pill approved">REGISTERED</span>']))}</section>`;
