@@ -385,7 +385,7 @@ html[data-vtx-theme="dark"] .announcement-modal h2,html[data-vtx-theme="dark"] .
 .vtx-mode-btn{white-space:nowrap;font-size:11px!important;font-weight:800!important;padding:9px 12px!important}
 .vtx-music-admin{border-color:#c5a45c!important}
 .ticker{flex:1 1 auto!important;min-width:0;min-height:52px;display:flex;align-items:center;padding:12px 18px!important;border-radius:13px!important;overflow:hidden;white-space:nowrap}
-.ticker span{display:inline-block;min-width:max-content!important;animation:marquee 46s linear infinite!important;font-size:12px;font-weight:850;letter-spacing:.09em}
+.ticker span{display:inline-block;min-width:max-content!important;animation:marquee 110s linear infinite!important;font-size:12px;font-weight:850;letter-spacing:.09em}
 .ticker:hover span{animation-play-state:paused}
 @media(max-width:850px){.topbar{flex-wrap:wrap}.ticker{order:2;flex-basis:100%}.vtx-header-controls{margin-left:auto}.vtx-mode-btn{font-size:10px!important;padding:8px 9px!important}}
 @media(prefers-reduced-motion:reduce){.ticker span{animation:none!important}}
@@ -427,7 +427,78 @@ html[data-vtx-theme="dark"] .main .announcement p{color:#dce4ee!important}
 html[data-vtx-theme="dark"] .main .timeline-comment{color:#e8edf5!important;background:#202b38!important}
 html[data-vtx-theme="dark"] .main .timeline-comment b{color:#fff!important}
 html[data-vtx-theme="dark"] .main .card :is(.symbol,.eyebrow,.ico){color:#e3c477!important}
-@media(prefers-reduced-motion:reduce){.ticker span{animation-duration:180s!important}}
+@media(prefers-reduced-motion:reduce){.ticker span{animation-duration:110s!important}}
+
+
+/* VANTHEX FINAL CONTRAST REPAIR — keep surface and text colors paired */
+html[data-vtx-theme="dark"] { color-scheme: dark !important; background:#0b1018 !important; color:#f4f7fb !important; }
+html[data-vtx-theme="dark"] body {
+  background: radial-gradient(ellipse at 80% 0%,rgba(198,158,74,.12),transparent 34%),
+              linear-gradient(135deg,#090d13 0%,#111925 55%,#0a0f16 100%) !important;
+  color:#f4f7fb !important;
+}
+html[data-vtx-theme="dark"] #app,
+html[data-vtx-theme="dark"] .app,
+html[data-vtx-theme="dark"] .main { background:transparent !important; color:#f4f7fb !important; }
+html[data-vtx-theme="dark"] .card,
+html[data-vtx-theme="dark"] .panel,
+html[data-vtx-theme="dark"] .rank-card,
+html[data-vtx-theme="dark"] .stat,
+html[data-vtx-theme="dark"] .table-wrap,
+html[data-vtx-theme="dark"] .timeline-post,
+html[data-vtx-theme="dark"] .announcement-modal,
+html[data-vtx-theme="dark"] .auth-card {
+  background:#1b2430 !important; color:#f4f7fb !important; border-color:#3a4656 !important;
+}
+html[data-vtx-theme="dark"] .main :is(h1,h2,h3,h4,h5,h6,p,span,strong,b,em,label,th,td,li,div),
+html[data-vtx-theme="dark"] .sidebar :is(a,span,strong,b,small) {
+  color:inherit;
+}
+html[data-vtx-theme="dark"] .main :is(h1,h2,h3,h4,h5,h6,p,label,th,td),
+html[data-vtx-theme="dark"] .main .card :is(div,span,strong,b,small),
+html[data-vtx-theme="dark"] .main .rank-card :is(div,span,strong,b,small),
+html[data-vtx-theme="dark"] .main .stat :is(div,span,strong,b,small) {
+  color:#f0f4f8 !important;
+}
+html[data-vtx-theme="dark"] .main :is(.muted,.hint,small,.subtle,.description,.meta,.help-text),
+html[data-vtx-theme="dark"] .main .card :is(.muted,.hint,small,.subtle,.description,.meta) {
+  color:#c0cad7 !important;
+}
+html[data-vtx-theme="dark"] .main :is(input,select,textarea) {
+  background:#101722 !important; color:#f4f7fb !important; border-color:#526176 !important;
+}
+html[data-vtx-theme="dark"] .main :is(input,textarea)::placeholder { color:#aebaca !important; opacity:1 !important; }
+html[data-vtx-theme="dark"] .main select option { background:#101722 !important; color:#f4f7fb !important; }
+html[data-vtx-theme="dark"] .main button:not(.gold):not(.danger):not(.success) {
+  color:#f4f7fb !important;
+}
+html[data-vtx-theme="dark"] .main button.ghost,
+html[data-vtx-theme="dark"] .main .ghost {
+  background:#263344 !important; color:#f4f7fb !important; border-color:#526176 !important;
+}
+html[data-vtx-theme="dark"] .main .pill,
+html[data-vtx-theme="dark"] .main .badge { color:#fff !important; }
+html[data-vtx-theme="dark"] .main .table-wrap table,
+html[data-vtx-theme="dark"] .main table { color:#f4f7fb !important; background:#1b2430 !important; }
+html[data-vtx-theme="dark"] .main table th { background:#263344 !important; color:#fff !important; }
+html[data-vtx-theme="dark"] .main table td { background:#1b2430 !important; color:#e8eef6 !important; border-color:#3a4656 !important; }
+
+/* Light theme: use a consistently light canvas and dark readable type. */
+html[data-vtx-theme="light"] { color-scheme:light !important; background:#f2f5f8 !important; color:#17212e !important; }
+html[data-vtx-theme="light"] body { background:linear-gradient(135deg,#f8fafc,#edf1f5) !important; color:#17212e !important; }
+html[data-vtx-theme="light"] .main :is(h1,h2,h3,h4,h5,h6,p,label,th,td),
+html[data-vtx-theme="light"] .main .card :is(div,span,strong,b,small) { color:#17212e !important; }
+html[data-vtx-theme="light"] .main :is(.muted,.hint,small,.subtle,.description,.meta,.help-text) { color:#536174 !important; }
+html[data-vtx-theme="light"] .main .card,
+html[data-vtx-theme="light"] .main .panel,
+html[data-vtx-theme="light"] .main .rank-card,
+html[data-vtx-theme="light"] .main .stat,
+html[data-vtx-theme="light"] .main .table-wrap,
+html[data-vtx-theme="light"] .main .timeline-post,
+html[data-vtx-theme="light"] .main .announcement-modal { background:#fff !important; color:#17212e !important; border-color:#dce3eb !important; }
+html[data-vtx-theme="light"] .main table th { background:#edf2f7 !important; color:#17212e !important; }
+html[data-vtx-theme="light"] .main table td { background:#fff !important; color:#263445 !important; }
+.ticker span { animation-duration:110s !important; }
 
 </style>
 
@@ -438,6 +509,135 @@ html[data-vtx-theme="dark"] .main .card :is(.symbol,.eyebrow,.ico){color:#e3c477
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="VANTHEX">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+
+
+
+
+
+<style id="vtx-final-theme-overrides">
+/* Final VANTHEX theme: page, cards, controls and every text layer share matching contrast. */
+html[data-vtx-theme="light"]{
+ color-scheme:light!important;
+ --vtx-page:#f3f5f8;--vtx-panel:#ffffff;--vtx-text:#17202b;--vtx-muted:#526174;
+}
+html[data-vtx-theme="light"] body,
+html[data-vtx-theme="light"] #app{
+ background:#f3f5f8!important;color:#17202b!important;
+}
+html[data-vtx-theme="light"] .main,
+html[data-vtx-theme="light"] #page{background:transparent!important;color:#17202b!important}
+html[data-vtx-theme="light"] .main h1,
+html[data-vtx-theme="light"] .main h2,
+html[data-vtx-theme="light"] .main h3,
+html[data-vtx-theme="light"] .main h4,
+html[data-vtx-theme="light"] .main p,
+html[data-vtx-theme="light"] .main label,
+html[data-vtx-theme="light"] .main strong,
+html[data-vtx-theme="light"] .main b,
+html[data-vtx-theme="light"] .main span,
+html[data-vtx-theme="light"] .main td,
+html[data-vtx-theme="light"] .main th{color:#17202b!important}
+html[data-vtx-theme="light"] .main small,
+html[data-vtx-theme="light"] .main .muted,
+html[data-vtx-theme="light"] .main .hint,
+html[data-vtx-theme="light"] .main .meta,
+html[data-vtx-theme="light"] .main .footer{color:#526174!important}
+html[data-vtx-theme="light"] .card,
+html[data-vtx-theme="light"] .panel,
+html[data-vtx-theme="light"] .rank-card,
+html[data-vtx-theme="light"] .stat,
+html[data-vtx-theme="light"] .table-wrap,
+html[data-vtx-theme="light"] .timeline-post,
+html[data-vtx-theme="light"] .announcement-modal{
+ background:#fff!important;color:#17202b!important;border:1px solid #dce3eb!important;
+}
+html[data-vtx-theme="light"] input,
+html[data-vtx-theme="light"] select,
+html[data-vtx-theme="light"] textarea{background:#fff!important;color:#17202b!important;border-color:#c7d0dc!important}
+html[data-vtx-theme="light"] input::placeholder,
+html[data-vtx-theme="light"] textarea::placeholder{color:#647286!important;opacity:1!important}
+html[data-vtx-theme="light"] table th{background:#edf1f5!important;color:#17202b!important}
+html[data-vtx-theme="light"] table td{background:#fff!important;color:#263445!important;border-color:#e0e5eb!important}
+html[data-vtx-theme="light"] .ticker{background:linear-gradient(105deg,#fffdf7,#f3ecdc,#fff)!important;color:#29251d!important;border-color:#dfd2ad!important}
+html[data-vtx-theme="light"] .ticker span{color:#29251d!important}
+html[data-vtx-theme="dark"]{
+ color-scheme:dark!important;
+ --vtx-page:#0e141d;--vtx-panel:#1b2430;--vtx-text:#f4f7fb;--vtx-muted:#c1cad6;
+}
+html[data-vtx-theme="dark"] body,
+html[data-vtx-theme="dark"] #app{
+ background:radial-gradient(ellipse at 80% 5%,rgba(176,139,62,.12),transparent 35%),linear-gradient(135deg,#0b1119,#151e29 55%,#0b1119)!important;
+ color:#f4f7fb!important;
+}
+html[data-vtx-theme="dark"] .main,
+html[data-vtx-theme="dark"] #page{
+ background:transparent!important;color:#f4f7fb!important;
+}
+html[data-vtx-theme="dark"] .main h1,
+html[data-vtx-theme="dark"] .main h2,
+html[data-vtx-theme="dark"] .main h3,
+html[data-vtx-theme="dark"] .main h4,
+html[data-vtx-theme="dark"] .main p,
+html[data-vtx-theme="dark"] .main label,
+html[data-vtx-theme="dark"] .main strong,
+html[data-vtx-theme="dark"] .main b,
+html[data-vtx-theme="dark"] .main span,
+html[data-vtx-theme="dark"] .main th{
+ color:#f4f7fb!important;text-shadow:none!important;
+}
+html[data-vtx-theme="dark"] .main small,
+html[data-vtx-theme="dark"] .main .muted,
+html[data-vtx-theme="dark"] .main .hint,
+html[data-vtx-theme="dark"] .main .meta,
+html[data-vtx-theme="dark"] .main td,
+html[data-vtx-theme="dark"] .main .footer{
+ color:#c1cad6!important;
+}
+html[data-vtx-theme="dark"] .card,
+html[data-vtx-theme="dark"] .panel,
+html[data-vtx-theme="dark"] .rank-card,
+html[data-vtx-theme="dark"] .stat,
+html[data-vtx-theme="dark"] .table-wrap,
+html[data-vtx-theme="dark"] .timeline-post,
+html[data-vtx-theme="dark"] .announcement-modal{
+ background:#1b2430!important;color:#f4f7fb!important;border:1px solid #394657!important;
+}
+html[data-vtx-theme="dark"] .card *,
+html[data-vtx-theme="dark"] .panel *,
+html[data-vtx-theme="dark"] .rank-card *,
+html[data-vtx-theme="dark"] .stat *,
+html[data-vtx-theme="dark"] .timeline-post *,
+html[data-vtx-theme="dark"] .announcement-modal *{text-shadow:none!important}
+html[data-vtx-theme="dark"] .card small,
+html[data-vtx-theme="dark"] .panel small,
+html[data-vtx-theme="dark"] .rank-card small,
+html[data-vtx-theme="dark"] .stat small{color:#c1cad6!important}
+html[data-vtx-theme="dark"] input,
+html[data-vtx-theme="dark"] select,
+html[data-vtx-theme="dark"] textarea{background:#101722!important;color:#f4f7fb!important;border:1px solid #465365!important}
+html[data-vtx-theme="dark"] input::placeholder,
+html[data-vtx-theme="dark"] textarea::placeholder{color:#aeb9c8!important;opacity:1!important}
+html[data-vtx-theme="dark"] select option{background:#101722!important;color:#f4f7fb!important}
+html[data-vtx-theme="dark"] table th{background:#263241!important;color:#f4f7fb!important}
+html[data-vtx-theme="dark"] table td{background:#1b2430!important;color:#e3e9f1!important;border-color:#354253!important}
+html[data-vtx-theme="dark"] a{color:#91c7ff!important}
+html[data-vtx-theme="dark"] .nav button{color:#e8edf4!important}
+html[data-vtx-theme="dark"] .nav button.active{background:#293646!important;color:#f6dfaa!important}
+html[data-vtx-theme="dark"] .ticker{background:linear-gradient(105deg,#201b12,#171d26,#111821)!important;color:#f6dfaa!important;border-color:#75613a!important}
+html[data-vtx-theme="dark"] .ticker span{color:#f6dfaa!important}
+html[data-vtx-theme="dark"] .notice{background:#202b38!important;color:#e9eef5!important;border-color:#3b4a5d!important}
+html[data-vtx-theme="dark"] .notice.error{background:#40262b!important;color:#ffe2e4!important;border-color:#75414a!important}
+html[data-vtx-theme="dark"] button.ghost{background:#202a37!important;color:#f4f7fb!important;border-color:#465365!important}
+html[data-vtx-theme="dark"] button.gold{background:linear-gradient(105deg,#f0d99c,#b58a32)!important;color:#161a20!important}
+html[data-vtx-theme="light"] button:disabled,
+html[data-vtx-theme="dark"] button:disabled{opacity:.65;cursor:wait}
+@media(max-width:850px){
+ html[data-vtx-theme="dark"] .main,
+ html[data-vtx-theme="dark"] #app{background-color:#0e141d!important}
+ html[data-vtx-theme="light"] .main,
+ html[data-vtx-theme="light"] #app{background-color:#f3f5f8!important}
+}
+</style>
 
 </head>
 <body>
@@ -456,38 +656,21 @@ const VIOLS=[['None',0,''],['Sexual Behaviour',3,'yellow'],['Attitude Behaviour'
 const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let sb=null,user=null,profile=null,loadError='',loadWarning='',tab='overview',data={members:[],claims:[],logs:[],announcements:[],announcementReads:[],messages:[],referrals:[],teams:[],merchClaims:[]},notice='',error='',proofFile=null,avatarFile=null,announceFile=null,channel=null;
 const VTX_THEME_KEY='vanthex_display_theme_v1';
-const VTX_MUSIC_KEY='vanthex_admin_music_enabled_v1';
-let vtxAudio=null,vtxMusicUnlockBound=false;
 function vtxTheme(){return localStorage.getItem(VTX_THEME_KEY)==='dark'?'dark':'light'}
 function applyVtxTheme(){
- const mode=vtxTheme();document.documentElement.dataset.vtxTheme=mode;document.documentElement.style.colorScheme=mode;
+ const mode=vtxTheme();
+ document.documentElement.dataset.vtxTheme=mode;
+ document.documentElement.style.colorScheme=mode;
  const button=document.getElementById('vtx-theme-toggle');
- if(button){button.textContent=mode==='dark'?'☀ LIGHT MODE':'☾ DARK MODE';button.setAttribute('aria-label',mode==='dark'?'Switch to light mode':'Switch to dark mode')}
-}
-function toggleVtxTheme(){localStorage.setItem(VTX_THEME_KEY,vtxTheme()==='dark'?'light':'dark');applyVtxTheme()}
-function vtxMusicEnabled(){return localStorage.getItem(VTX_MUSIC_KEY)!=='off'}
-function ensureVtxAudio(){
- if(vtxAudio)return vtxAudio;
- // Resolve from the deployed site root so GitHub Pages project paths work too.
- const musicUrl=new URL('assets/Victory-Circuit.mp3',document.baseURI).href;
- vtxAudio=new Audio();vtxAudio.src=musicUrl;vtxAudio.loop=true;vtxAudio.preload='auto';vtxAudio.volume=.42;
- vtxAudio.setAttribute('aria-hidden','true');vtxAudio.addEventListener('error',()=>console.error('VANTHEX soundtrack could not load:',musicUrl,vtxAudio.error));
- document.body.appendChild(vtxAudio);vtxAudio.load();return vtxAudio;
-}
-async function startVtxMusic(){
- if(!user||!profile||!vtxMusicEnabled())return;
- const audio=ensureVtxAudio();
- try{await audio.play();vtxMusicUnlockBound=false}
- catch(e){
-  // Browsers block autoplay until a real user gesture. Retry on the first gesture.
-  if(!vtxMusicUnlockBound){vtxMusicUnlockBound=true;
-   const unlock=()=>{vtxMusicUnlockBound=false;if(user&&profile&&vtxMusicEnabled())startVtxMusic()};
-   ['pointerdown','touchstart','keydown'].forEach(type=>document.addEventListener(type,unlock,{once:true,capture:true}));
-  }
+ if(button){
+  button.textContent=mode==='dark'?'☀ LIGHT MODE':'☾ DARK MODE';
+  button.setAttribute('aria-label',mode==='dark'?'Switch to light mode':'Switch to dark mode');
  }
 }
-function syncVtxMusic(){if(!user||!profile)return;if(vtxMusicEnabled())startVtxMusic();else if(vtxAudio){vtxAudio.pause();vtxAudio.currentTime=0}}
-function toggleVtxMusic(){if(!isAdmin())return;localStorage.setItem(VTX_MUSIC_KEY,vtxMusicEnabled()?'off':'on');syncVtxMusic();render()}
+function toggleVtxTheme(){
+ localStorage.setItem(VTX_THEME_KEY,vtxTheme()==='dark'?'light':'dark');
+ applyVtxTheme();
+}
 
 const fmt=n=>Number(n||0).toLocaleString('en-PH'), date=s=>s?new Date(s).toLocaleString():'—', isAdmin=()=>profile?.role==='admin', blocked=()=>profile?.kicked||(profile?.suspended_until&&new Date(profile.suspended_until)>new Date()), eligible=()=>!blocked();
 function memberDuration(s){if(!s)return '—';const start=new Date(s),now=new Date();let months=(now.getFullYear()-start.getFullYear())*12+now.getMonth()-start.getMonth();if(now.getDate()<start.getDate())months--;months=Math.max(0,months);const years=Math.floor(months/12),rem=months%12;return years?`${years}y ${rem}m`:`${rem} month${rem===1?'':'s'}`}
@@ -514,7 +697,35 @@ async function boot(){
  }catch(e){renderSetup(e?.message||String(e))}
 }
 function renderSetup(msg=''){ $('#app').innerHTML=`<div class="auth-wrap"><div class="auth-card brand">${logo()}<h1>VANTHEX ESPORTS</h1><p>SUPABASE CONNECTION REQUIRED</p><div class="configwarn">Open <b>index.html</b> in GitHub and replace <code>SUPABASE_URL</code> and <code>SUPABASE_ANON_KEY</code> near the bottom with your Supabase project's URL and publishable anon key.</div><p class="hint">Supabase Dashboard → Project Settings → API. Use the public anon key, never the service_role key.</p>${msg?`<p class="hint">${esc(msg)}</p>`:''}<button class="gold" onclick="location.reload()">CHECK CONNECTION</button></div></div>`}
-function authView(mode='login'){tab='auth';$('#app').innerHTML=`<div class="auth-wrap"><div class="auth-card"><div class="brand">${logo()}<h1>VANTHEX ESPORTS</h1><p>ROS ORIGIN REWARDS & LOYALTY</p></div>${shellMsg()}<div class="tabswitch"><button class="${mode==='login'?'gold':'ghost'}" onclick="authView('login')">SIGN IN</button><button class="${mode==='signup'?'gold':'ghost'}" onclick="authView('signup')">CREATE ACCOUNT</button></div><form class="formstack" id="authform">${mode==='signup'?`<label>Display name<input name="username" required maxlength="40"></label><label>ROS Origin IGN<input name="ign" required maxlength="40"></label><label>ROS Origin UID<input name="uid" required maxlength="40"></label>`:''}<label>Email<input type="email" name="email" required autocomplete="email"></label><label>Password<input type="password" name="password" required minlength="6" autocomplete="${mode==='login'?'current-password':'new-password'}"></label><button class="gold">${mode==='login'?'SIGN IN':'CREATE PLAYER ACCOUNT'}</button></form><p class="hint">Only register accounts for yourself. Your player identity can be updated in My Profile.</p></div></div>`;$('#authform').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target),email=f.get('email'),password=f.get('password');try{let r;if(mode==='signup')r=await sb.auth.signUp({email,password,options:{data:{username:f.get('username'),ign:f.get('ign'),uid:f.get('uid')}}});else r=await sb.auth.signInWithPassword({email,password});if(r.error)throw r.error;if(mode==='signup'&&!r.data.session){notice='Account created. Check your email to confirm, then sign in.';authView('login')}else{user=r.data.user;await loadAll()}}catch(x){flash(x.message,true)}}}
+function authView(mode='login'){tab='auth';$('#app').innerHTML=`<div class="auth-wrap"><div class="auth-card"><div class="brand">${logo()}<h1>VANTHEX ESPORTS</h1><p>ROS ORIGIN REWARDS & LOYALTY</p></div>${shellMsg()}<div class="tabswitch"><button class="${mode==='login'?'gold':'ghost'}" onclick="authView('login')">SIGN IN</button><button class="${mode==='signup'?'gold':'ghost'}" onclick="authView('signup')">CREATE ACCOUNT</button></div><form class="formstack" id="authform">${mode==='signup'?`<label>Display name<input name="username" required maxlength="40"></label><label>ROS Origin IGN<input name="ign" required maxlength="40"></label><label>ROS Origin UID<input name="uid" required maxlength="40"></label>`:''}<label>Email<input type="email" name="email" required autocomplete="email"></label><label>Password<input type="password" name="password" required minlength="6" autocomplete="${mode==='login'?'current-password':'new-password'}"></label><button type="submit" class="gold">${mode==='login'?'SIGN IN':'CREATE PLAYER ACCOUNT'}</button></form><p class="hint">Only register accounts for yourself. Your player identity can be updated in My Profile.</p></div></div>`;$('#authform').onsubmit=async e=>{
+ e.preventDefault();
+ const form=e.currentTarget;
+ if(form.dataset.submitting==='1')return;
+ const submit=form.querySelector('button[type="submit"],button:not([type])');
+ const f=new FormData(form),email=String(f.get('email')||'').trim().toLowerCase(),password=f.get('password');
+ form.dataset.submitting='1';
+ if(submit){submit.disabled=true;submit.dataset.originalText=submit.textContent;submit.textContent=mode==='signup'?'CREATING ACCOUNT…':'SIGNING IN…'}
+ try{
+  let r;
+  if(mode==='signup')r=await sb.auth.signUp({email,password,options:{data:{username:f.get('username'),ign:f.get('ign'),uid:f.get('uid')}}});
+  else r=await sb.auth.signInWithPassword({email,password});
+  if(r.error)throw r.error;
+  if(mode==='signup'&&!r.data.session){notice='Account created. Check your email to confirm, then sign in.';authView('login')}
+  else{user=r.data.user;await loadAll()}
+ }catch(x){
+  const message=x?.message||'Something went wrong. Please try again.';
+  if(/rate.?limit|email rate limit|too many requests|429/i.test(message)){
+   flash('Supabase has temporarily limited registration emails. Please do not keep pressing Create Account. Wait for the limit to reset, or ask the administrator to configure a custom SMTP email provider in Supabase Authentication → SMTP Settings. This is an email-delivery limit, not a limit on the number of clan members.',true);
+  }else if(/already registered|user already exists/i.test(message)){
+   flash('This email already has an account. Please sign in or use the password recovery option.',true);
+  }else flash(message,true);
+ }finally{
+  if(form.isConnected){
+   delete form.dataset.submitting;
+   if(submit){submit.disabled=false;submit.textContent=submit.dataset.originalText|| (mode==='signup'?'CREATE PLAYER ACCOUNT':'SIGN IN');delete submit.dataset.originalText}
+  }
+ }
+}}
 async function loadAll(){
  if(!sb||!user)return;
  loadError='';loadWarning='';
@@ -625,7 +836,7 @@ function timelinePage(){
 }
 
 function navItems(){return [['overview','⌂','Dashboard'],['timeline','▤','Timeline'],['rewards','◇','Diamond Rewards'],['claims','◈','My Claims'],['teamregister','⚔','Team Registration'],['teams','♜','Registered Teams'],['teamrewards','◆','Team Rewards'],['merch','▣','Merch & Vouchers'],['leaderboard','♛','Leaderboard'],['members','♙','Members'],['profile','◎','My Profile'],['announcements','▤','Announcements'],['referrals','♧','Referrals'],['chat','☏','Clan Chat'],...(isAdmin()?[['admin','⚙','Admin Control']]:[]) ]}
-function render(){if(!user){authView('login');return}if(!profile){$('#app').innerHTML=`<div class="auth-wrap"><div class="auth-card"><div class="brand">${logo()}<h1>VANTHEX ESPORTS</h1><p>PLAYER PROFILE COULD NOT LOAD</p></div><div class="notice error">${esc(loadError||'The player profile is unavailable.')}</div><p class="hint">First identify whether this is a connection failure or a database permission/schema error. For “Failed to fetch”, verify the Supabase Project URL, active project status, browser/network access and Supabase API availability. For a returned SQL error, check the profiles table, its SELECT policy and SQL migrations in Supabase → Logs → API.</p><div class="row"><button class="gold" onclick="loadAll()">RETRY PROFILE</button><button class="ghost" onclick="signout()">SIGN OUT</button></div></div></div>`;return}const item=navItems().find(x=>x[0]===tab);$('#app').innerHTML=`<div class="app"><aside class="sidebar" id="sidebar"><div class="sidebrand">${logo()}<div><b>VANTHEX</b><small>ESPORTS • VTX</small></div></div><nav class="nav">${navItems().map(([id,ic,name])=>`<button class="${tab===id?'active':''}" onclick="go('${id}')"><span class="ico">${ic}</span>${name}</button>`).join('')}</nav><div class="sideuser"><img class="avatar" src="${esc(profile.avatar_url||'')}" onerror="this.outerHTML='<div class=\'avatar\'>${esc((profile.username||'V')[0].toUpperCase())}</div>'"><div class="who"><b>${esc(profile.username)}</b><small>${esc(profile.vip_level||'Recruit')} • ${esc(profile.player_tag||'Casual Player')}</small></div><button class="ghost" title="Sign out" onclick="signout()">↪</button></div></aside><main class="main"><div class="topbar"><button class="ghost mobilemenu" onclick="$('#sidebar').classList.toggle('open')">☰</button><div class="ticker"><span>${(()=>{const message=data.announcements.length?data.announcements.map(a=>esc(a.title)).join('　 ✦　 '):'VANTHEX ESPORTS • RISE ABOVE. STRIKE WITH PRECISION.';const line=`✦　VANTHEX ESPORTS [VTX]　✦　${message}　✦　ROS ORIGIN　✦　LOYALTY • TEAMWORK • DISCIPLINE • VICTORY　✦　RISE ABOVE. STRIKE WITH PRECISION.　✦　`;return line+line+line+line})()}</span></div><div class="vtx-header-controls"><button class="ghost vtx-mode-btn" id="vtx-theme-toggle" onclick="toggleVtxTheme()" type="button">☾ DARK MODE</button>${isAdmin()?`<button class="ghost vtx-mode-btn vtx-music-admin" onclick="toggleVtxMusic()" type="button">${vtxMusicEnabled()?'♫ MUSIC ON':'♫ MUSIC OFF'}</button>`:''}<span class="pill">${isAdmin()?'ADMIN':'PLAYER'}</span></div></div>${shellMsg()}${loadWarning?`<div class="notice error">${esc(loadWarning)}</div>`:''}<div id="page">${pageContent()}</div><div class="footer">© ${new Date().getFullYear()} VANTHEX ESPORTS [VTX] • ROS ORIGIN • RISE ABOVE. STRIKE WITH PRECISION.</div></main></div>${announcementPopupHtml()}`;applyVtxTheme();syncVtxMusic()}
+function render(){if(!user){authView('login');return}if(!profile){$('#app').innerHTML=`<div class="auth-wrap"><div class="auth-card"><div class="brand">${logo()}<h1>VANTHEX ESPORTS</h1><p>PLAYER PROFILE COULD NOT LOAD</p></div><div class="notice error">${esc(loadError||'The player profile is unavailable.')}</div><p class="hint">First identify whether this is a connection failure or a database permission/schema error. For “Failed to fetch”, verify the Supabase Project URL, active project status, browser/network access and Supabase API availability. For a returned SQL error, check the profiles table, its SELECT policy and SQL migrations in Supabase → Logs → API.</p><div class="row"><button class="gold" onclick="loadAll()">RETRY PROFILE</button><button class="ghost" onclick="signout()">SIGN OUT</button></div></div></div>`;return}const item=navItems().find(x=>x[0]===tab);$('#app').innerHTML=`<div class="app"><aside class="sidebar" id="sidebar"><div class="sidebrand">${logo()}<div><b>VANTHEX</b><small>ESPORTS • VTX</small></div></div><nav class="nav">${navItems().map(([id,ic,name])=>`<button class="${tab===id?'active':''}" onclick="go('${id}')"><span class="ico">${ic}</span>${name}</button>`).join('')}</nav><div class="sideuser"><img class="avatar" src="${esc(profile.avatar_url||'')}" onerror="this.outerHTML='<div class=\'avatar\'>${esc((profile.username||'V')[0].toUpperCase())}</div>'"><div class="who"><b>${esc(profile.username)}</b><small>${esc(profile.vip_level||'Recruit')} • ${esc(profile.player_tag||'Casual Player')}</small></div><button class="ghost" title="Sign out" onclick="signout()">↪</button></div></aside><main class="main"><div class="topbar"><button class="ghost mobilemenu" onclick="$('#sidebar').classList.toggle('open')">☰</button><div class="ticker"><span>${(()=>{const message=data.announcements.length?data.announcements.map(a=>esc(a.title)).join('　 ✦　 '):'VANTHEX ESPORTS • RISE ABOVE. STRIKE WITH PRECISION.';const line=`✦　VANTHEX ESPORTS [VTX]　✦　${message}　✦　ROS ORIGIN　✦　LOYALTY • TEAMWORK • DISCIPLINE • VICTORY　✦　RISE ABOVE. STRIKE WITH PRECISION.　✦　`;return line+line+line+line})()}</span></div><div class="vtx-header-controls"><button class="ghost vtx-mode-btn" id="vtx-theme-toggle" onclick="toggleVtxTheme()" type="button">☾ DARK MODE</button><span class="pill">${isAdmin()?'ADMIN':'PLAYER'}</span></div></div>${shellMsg()}${loadWarning?`<div class="notice error">${esc(loadWarning)}</div>`:''}<div id="page">${pageContent()}</div><div class="footer">© ${new Date().getFullYear()} VANTHEX ESPORTS [VTX] • ROS ORIGIN • RISE ABOVE. STRIKE WITH PRECISION.</div></main></div>${announcementPopupHtml()}`;applyVtxTheme()}
 
 function announcementPopupHtml(){
  if(!user||!profile)return '';
