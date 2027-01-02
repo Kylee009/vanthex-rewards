@@ -2,8 +2,7 @@
   "id": "./",
   "name": "VANTHEX ESPORTS",
   "short_name": "VANTHEX",
-  "description": "VANTHEX ESPORTS ROS Origin rewards, loyalty and clan portal.",
-  "lang": "en",
+  "description": "VANTHEX ESPORTS ROS Origin rewards, team registration and merchandise portal.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -33,10 +32,5 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ],
-  "categories": [
-    "games",
-    "entertainment",
-    "social"
   ]
 }
